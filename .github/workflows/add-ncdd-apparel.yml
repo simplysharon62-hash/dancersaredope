@@ -5,6 +5,7 @@ on:
       - .github/workflows/add-ncdd-apparel.yml
   workflow_dispatch:
 permissions:
+  # Triggered by this workflow-file update.
   contents: write
 jobs:
   update-navigation:
